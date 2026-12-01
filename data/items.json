@@ -1,8 +1,64 @@
 [
   {
-    "source": "Google",
+    "source": "Codex Releases",
     "category": "AI科技",
-    "title": "How autonomous agents are reshaping software engineering",
+    "title": "rust-v0.174.0-alpha.13",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.13",
+    "date": "2026-12-01",
+    "id": "d873171dd425dab3f465"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.173.0-alpha.4.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4.1",
+    "date": "2026-12-01",
+    "id": "72798cc835b81e26a83c"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.12",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.12",
+    "date": "2026-12-01",
+    "id": "6e8d518d10f8110d93c4"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.11",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+    "date": "2026-12-01",
+    "id": "5f35e2ff1ee627b21726"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.10",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
+    "date": "2026-11-30",
+    "id": "e558595e0eec0b5a20e0"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "date": "2026-11-30",
+    "id": "dfe6a727ca343e6a0e4b"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "date": "2026-11-30",
+    "id": "d62724b66bea12e59e6f"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "How agents are reshaping software engineering",
     "date": "2026-11-30",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
     "summary": "Google 介绍自主软件工程智能体的发展及 Antigravity 的编排、远程执行等方向。重点关注对个人开发工作流的实际改进。",
@@ -14,6 +70,94 @@
     ],
     "priority": "关注",
     "id": "af6f245f558be2b21504"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "date": "2026-11-30",
+    "id": "2e598992e77a1b9f2b8c"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.9",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
+    "date": "2026-11-27",
+    "id": "cd7b3ffd63bc44ec8fd0"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.7",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.7",
+    "date": "2026-11-26",
+    "id": "c19aa18de1b8d9c2d142"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.8",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.8",
+    "date": "2026-11-26",
+    "id": "b7dfea651eb949aa9277"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "How to choose the next safe step in application modernization",
+    "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "date": "2026-11-25",
+    "id": "bbd93c6708a5734971e3"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.6",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.6",
+    "date": "2026-11-25",
+    "id": "9af1b59be58229d3e17e"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.5",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5",
+    "date": "2026-11-25",
+    "id": "5020bac089b746ad3706"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Art of play in the age of AI",
+    "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "date": "2026-11-25",
+    "id": "4d22e35f54c91e8c4492"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Additions to the Entity List",
+    "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+    "date": "2026-11-25",
+    "id": "324822135c09958015f1"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "date": "2026-11-24",
+    "id": "a7a0adf7d6c734e350c9"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "These are the gifts developers will actually want",
+    "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+    "date": "2026-11-24",
+    "id": "927e02a5f82d0df22187"
   },
   {
     "source": "Google",
@@ -31,7 +175,7 @@
     "id": "be0aed2f51056a6d6c6f"
   },
   {
-    "source": "OFAC",
+    "source": "OFAC Recent Actions",
     "category": "贸易合规",
     "title": "Iran-related Designations",
     "date": "2026-11-23",
@@ -47,6 +191,78 @@
     "id": "ae98021b8cf4cd755fe4"
   },
   {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Additional Protocol Report Forms",
+    "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23758/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "date": "2026-11-23",
+    "id": "a0379e4bbd72a5d469a5"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "A more tailored Google Search that’s uniquely yours",
+    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+    "date": "2026-11-23",
+    "id": "4f5fe20de68e9dfdec37"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Iran Designations; Issuance of Cuba Frequently Asked Questions",
+    "url": "https://ofac.treasury.gov/recent-actions/20261120",
+    "date": "2026-11-20",
+    "id": "b4fc29c4ebef0f1d3d38"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
+    "url": "https://ofac.treasury.gov/recent-actions/20261119",
+    "date": "2026-11-19",
+    "id": "a467bdf09321246f2cbd"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+    "date": "2026-11-19",
+    "id": "63610b904de29506452a"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "The best things in open source are built together",
+    "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+    "date": "2026-11-19",
+    "id": "4e521c21205fa9b10785"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Addressing Remote Access to Advanced Semiconductors",
+    "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+    "date": "2026-11-19",
+    "id": "1d0facc67b4a645178ff"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Introducing Tool Retrieval in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+    "date": "2026-11-19",
+    "id": "056cf0b58a3dbace6833"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Counter Terrorism Designations",
+    "url": "https://ofac.treasury.gov/recent-actions/20261118",
+    "date": "2026-11-18",
+    "id": "c8401b2f2a7dc2dfb2c3"
+  },
+  {
     "source": "OpenAI",
     "category": "AI科技",
     "title": "Managing frontier AI risk: From training to deployment",
@@ -60,6 +276,38 @@
     ],
     "priority": "普通",
     "id": "99be0c0a7e074380d1a5"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "The Gemini app is now available on lower-memory Android devices.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+    "date": "2026-11-18",
+    "id": "0191a8cf5007a7e305ee"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+    "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "date": "2026-11-17",
+    "id": "c68cb5d11f8dc6196bba"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Put Gemini to work for you",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+    "date": "2026-11-17",
+    "id": "830da74434e8505c737e"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Building the Agent Host Protocol for sessions that continue across devices",
+    "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+    "date": "2026-11-17",
+    "id": "57b03ec42d31d8f48698"
   },
   {
     "source": "BIS",
@@ -78,6 +326,206 @@
     "id": "16c99632466204479932"
   },
   {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "New Ask Maps features to help with holiday travel and prep",
+    "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+    "date": "2026-11-16",
+    "id": "11608d311d0047796796"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Counter Narcotics and Counter Terrorism Designations",
+    "url": "https://ofac.treasury.gov/recent-actions/20261113",
+    "date": "2026-11-13",
+    "id": "eb69c538280d38d6acbf"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "GitHub availability report: October 2026",
+    "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
+    "date": "2026-11-13",
+    "id": "eaf76493fdb0b4bfceb5"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+    "date": "2026-11-12",
+    "id": "d6d23163b98ddfa1ea7a"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Build once, run on any agent: A practical guide to agent skills",
+    "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+    "date": "2026-11-12",
+    "id": "d121304c3de64e9ed00c"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
+    "date": "2026-11-11",
+    "id": "e09fad6dcc25f1ba697c"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+    "date": "2026-11-11",
+    "id": "3d65ccc2f5cdce6978b3"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+    "date": "2026-11-11",
+    "id": "02bfed5e7aa817ea9dcb"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Gemini Intelligence: New features, on more devices",
+    "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+    "date": "2026-11-10",
+    "id": "fafff4292c09fd9370c5"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+    "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+    "date": "2026-11-10",
+    "id": "e192e4f92a704298f96f"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Google Cloud launches Gemini for healthcare.",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+    "date": "2026-11-10",
+    "id": "c979be8e72cc92b8a0fb"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Iran Designation Update",
+    "url": "https://ofac.treasury.gov/recent-actions/20261109",
+    "date": "2026-11-09",
+    "id": "b26e34c6eb5135ff4a76"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
+    "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
+    "date": "2026-11-09",
+    "id": "763348ed4a69c06c5d23"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Application Process To Waive the Import Qualification Criteria Measures To Restrict Stockpiling of Polysilicon and Polysilicon Derivatives",
+    "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22726/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "date": "2026-11-06",
+    "id": "72efaacecd500464995a"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Section 232 National Security Adjustments to Imports of Specialty Pharmaceuticals and Associated Ingredients",
+    "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22725/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "date": "2026-11-06",
+    "id": "3cc8899495aabd8ebc65"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Iran-related Designations",
+    "url": "https://ofac.treasury.gov/recent-actions/20261106",
+    "date": "2026-11-06",
+    "id": "1b79dc40da6d0bf41b5b"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
+    "url": "https://ofac.treasury.gov/recent-actions/20261105",
+    "date": "2026-11-05",
+    "id": "52e80b4843e2feb32b83"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+    "date": "2026-11-05",
+    "id": "485654c1f98a7cdcb606"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+    "url": "https://ofac.treasury.gov/recent-actions/20261104",
+    "date": "2026-11-04",
+    "id": "cce5babecfcacecff682"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "The latest AI news we announced in October 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
+    "date": "2026-11-02",
+    "id": "996c88dfa31d64c0a9d6"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Issuance of Amended Iran-related General License",
+    "url": "https://ofac.treasury.gov/recent-actions/20261029",
+    "date": "2026-10-29",
+    "id": "c46daaaa9a6d032929a0"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Order Renewing Order Temporarily Denying Export Privileges",
+    "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21840/order-renewing-order-temporarily-denying-export-privileges",
+    "date": "2026-10-27",
+    "id": "17333c0bbc7ab9857c23"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Our newest AI Quest: Mapping the human brain",
+    "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
+    "date": "2026-10-26",
+    "id": "9a15b40232fdbf825a34"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Southeast Asia’s digital economy to hit $368 billion",
+    "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
+    "date": "2026-10-21",
+    "id": "78cebe09803b57417ff2"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Guidance to U.S. Customs and Border Protection Regarding the Assessment of “U.S. Content” for Purposes of Implementing Tariffs Pursuant to Clause (2)(D) of Proclamation 11032 of June 1, 2026",
+    "url": "https://www.federalregister.gov/documents/2026/10/14/2026-20938/guidance-to-us-customs-and-border-protection-regarding-the-assessment-of-us-content-for-purposes-of",
+    "date": "2026-10-14",
+    "id": "c49c0c64877dd2f2c2d3"
+  },
+  {
     "source": "IMF",
     "category": "商业财经",
     "title": "Rising Sovereign Yields Raise the Fiscal Stakes",
@@ -91,6 +539,102 @@
     ],
     "priority": "普通",
     "id": "3335e77aab4e1f9174d6"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Five-Year Records Retention Requirement for Export Transactions and Boycott Actions",
+    "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20058/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "date": "2026-09-30",
+    "id": "6a518e943c9dcfa814a3"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "URAL Airlines JSC, Utrenniy Lane 1-g, Yekaterinburg, Russia 620025; Order Renewing Temporary Denial of Export Privileges",
+    "url": "https://www.federalregister.gov/documents/2026/09/29/2026-19927/ural-airlines-jsc-utrenniy-lane-1-g-yekaterinburg-russia-620025-order-renewing-temporary-denial-of",
+    "date": "2026-09-29",
+    "id": "be927ab6862349f0a805"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Measures To Restrict Stockpiling of Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+    "url": "https://www.federalregister.gov/documents/2026/09/24/2026-19537/measures-to-restrict-stockpiling-of-polysilicon-and-polysilicon-derivatives-under-proclamation-11052",
+    "date": "2026-09-24",
+    "id": "bd1de9f1f6b2bfe7cc48"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Guidance and Procedures for Implementing Tariff Adjustments for Specialty Pharmaceuticals and Associated Pharmaceutical Ingredients and Technical Corrections to the Harmonized Tariff Schedule of the United States for Duties Imposed Under Proclamation 11020",
+    "url": "https://www.federalregister.gov/documents/2026/09/23/2026-19498/guidance-and-procedures-for-implementing-tariff-adjustments-for-specialty-pharmaceuticals-and",
+    "date": "2026-09-23",
+    "id": "4742b31043c0ea3894cf"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "PJSC Aeroflot, 1 Arbat St., 119019, Moscow, Russia; Order Renewing Temporary Denial of Export Privileges",
+    "url": "https://www.federalregister.gov/documents/2026/09/17/2026-19020/pjsc-aeroflot-1-arbat-st-119019-moscow-russia-order-renewing-temporary-denial-of-export-privileges",
+    "date": "2026-09-17",
+    "id": "c0a5546c45cbfdd5c37a"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "UTair Aviation JSC, Khanty-Mansiysk Airport, Tyumen Region, Russia 628012; Order Renewing Temporary Denial of Export Privileges",
+    "url": "https://www.federalregister.gov/documents/2026/09/17/2026-19019/utair-aviation-jsc-khanty-mansiysk-airport-tyumen-region-russia-628012-order-renewing-temporary",
+    "date": "2026-09-17",
+    "id": "4a85c4084b2796333dc5"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Azur Air, Office 29, Vzletnaya St. 57, Krasnoyarsk, Russia 660020; Order Renewing Temporary Denial of Export Privileges",
+    "url": "https://www.federalregister.gov/documents/2026/09/17/2026-19021/azur-air-office-29-vzletnaya-st-57-krasnoyarsk-russia-660020-order-renewing-temporary-denial-of",
+    "date": "2026-09-17",
+    "id": "2dc4bbb57c1eecaaa1f6"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Streamlining Export Controls for Drone Exports",
+    "url": "https://www.federalregister.gov/documents/2026/08/28/C1-2026-16628/streamlining-export-controls-for-drone-exports",
+    "date": "2026-08-28",
+    "id": "d719fa60b2b6a42dab56"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Directive Allocation Orders Under the Defense Priorities and Allocations System in Response to Presidential Determination on Recoverable Critical Minerals and Materials",
+    "url": "https://www.federalregister.gov/documents/2026/08/25/2026-17323/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "date": "2026-08-25",
+    "id": "b58095613f99f648ed93"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Revisions to the Entity List",
+    "url": "https://www.federalregister.gov/documents/2026/08/24/2026-17231/revisions-to-the-entity-list",
+    "date": "2026-08-24",
+    "id": "5c3e68f6c3c3d400a952"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Removal From the Entity List",
+    "url": "https://www.federalregister.gov/documents/2026/08/24/2026-17230/removal-from-the-entity-list",
+    "date": "2026-08-24",
+    "id": "07a2991e64c2b8ab3249"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Streamlining Export Controls for Drone Exports",
+    "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16628/streamlining-export-controls-for-drone-exports",
+    "date": "2026-08-14",
+    "id": "1f1705ec26f4fa041206"
   },
   {
     "source": "Google Arts & Culture",

@@ -27,7 +27,7 @@ def date(s):
     try:return parsedate_to_datetime(s).date().isoformat()
     except (ValueError,TypeError):return s[:10] if re.match(r'^\d{4}-\d{2}-\d{2}',s) else ''
 def record(s,title,url,d):
-    return dict(source=s['name'],category=s['category'],title=clean(title),url=url,date=d,priority='普通')
+    return dict(source=s['name'],category=s['category'],title=clean(title),url=url,date=d)
 def parse_feed(s,raw):
     root=ET.fromstring(raw); results=[]
     for x in root.iter():

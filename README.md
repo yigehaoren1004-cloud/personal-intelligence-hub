@@ -7,7 +7,7 @@
 - ChatGPT：产品/验收。Codex：个人本地仓库唯一整合者、部署及缺陷修复。Antigravity：独立验收，不并行写主分支。Muse：提供真实内容候选，暂不接自动写入；无需调用它来定时抓取。
 - 在个人电脑独立目录解压。不能访问或上传雇主的 Radar 源码、内部资料、服务器凭证和数据；如有授权，再选择通用适配器复用。当前没有实际读取这些旧仓库代码，因此只能复用架构与已知经验。
 - Python 3.11+，无第三方依赖。`python -m unittest -v`；`python collect.py` 更新；`python -m http.server 8000 --directory site` 本地访问。已有初始页面不需要先运行脚本。
-- 个人公开 GitHub 仓库（默认仅公开内容），默认分支 main，Settings > Pages > Source: GitHub Actions；启用工作流写入权限（必要时调整仓库分支规则），首次手动运行 Update and publish PIH。工作流直接部署 Pages，不依赖机器人提交触发二次构建。每天北京时间 08:23 / 20:23 计划运行，可能延迟。GitHub Actions/Pages 的使用资格和实际可访问性需验证。
+- 个人公开 GitHub 仓库仅发布公开来源。默认分支为 `main`，在 Settings > Pages > Source 选择 GitHub Actions，首次在默认分支手动运行 Update and publish PIH。此工作流串行运行，每次从最新默认分支采集，提交数据和页面后直接部署 Pages。计划每天北京时间 08:23 / 20:23 运行，实际启动时间以 GitHub 为准。
 - 静态站是第一版唯一生产目标；Firebase/ChatGPT Sites 不同时维护，只有 Pages 确实不可用时才迁移。无额外 AI API、常驻服务器或付费数据库。
 
 ## Codex 接手任务（复制即用）
@@ -20,8 +20,10 @@
 4. Antigravity 独立验证页面和运行日志，提交具体复现与最小修复建议，由 Codex 合并；不直接部署。
 5. Muse 按周输出候选源、实际条目和证据链接，先以 Markdown/JSON 交给 Codex 审核，不配置自动互调。
 
-## 明确未完成
-- 当前容器无法联网，自动采集未实测；源状态不标绿。OFAC RSS 已停止，使用官方网页适配器；HTML结构变化需实测。
+## 实采记录
+- 2026-12-01 在 Codex Cloud 工作区实采：Federal Register BIS API、OFAC 官方页面、Google AI RSS、Codex Atom 和 GitHub Blog RSS 均返回 HTTP 200，分别解析 20、10、20、10、10 条。两次采集后均为 76 条唯一链接。IMF、Google Arts & Culture、BBC Learning English 保留人工维护。
+
+## 使用边界
 - 初始快照中的英语句为自写练习，非原文引述。自动采集默认只发布标题、日期和原文链接，不冒充自动摘要；不复制付费内容。
 - 未配置跨设备同步、登录或个人云端数据。公开站点不适合个人健康或公司数据。
 - 单元测试是解析/幂等测试，不等同于线上成功。没有实机 iOS 浏览和朗读测试。
