@@ -1,0 +1,10 @@
+[
+ {"id":"fr-bis","name":"Federal Register · BIS","category":"贸易合规","kind":"federal_register","url":"https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&order=newest&per_page=20","homepage":"https://www.federalregister.gov/agencies/industry-and-security-bureau"},
+ {"id":"ofac","name":"OFAC Recent Actions","category":"贸易合规","kind":"ofac","url":"https://ofac.treasury.gov/recent-actions","homepage":"https://ofac.treasury.gov/recent-actions"},
+ {"id":"google-ai","name":"Google AI","category":"AI科技","kind":"feed","url":"https://blog.google/innovation-and-ai/technology/ai/rss/","homepage":"https://blog.google/innovation-and-ai/technology/ai/"},
+ {"id":"codex","name":"Codex Releases","category":"AI科技","kind":"feed","url":"https://github.com/openai/codex/releases.atom","homepage":"https://github.com/openai/codex/releases"},
+ {"id":"github","name":"GitHub Blog","category":"AI科技","kind":"feed","url":"https://github.blog/feed/","homepage":"https://github.blog/"},
+ {"id":"imf","name":"IMF PFM Blog","category":"商业财经","kind":"manual","url":"https://blog-pfm.imf.org/en","homepage":"https://blog-pfm.imf.org/en"},
+ {"id":"art","name":"Google Arts & Culture","category":"艺术设计","kind":"manual","url":"https://artsandculture.google.com/","homepage":"https://artsandculture.google.com/"},
+ {"id":"english","name":"BBC Learning English","category":"英语学习","kind":"manual","url":"https://www.bbc.co.uk/learningenglish/","homepage":"https://www.bbc.co.uk/learningenglish/"}
+]

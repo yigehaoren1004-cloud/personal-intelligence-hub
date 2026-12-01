@@ -1,0 +1,42 @@
+name: Update and publish PIH
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 0,12 * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pih-single-writer
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v
+      - run: python collect.py
+      - run: |
+          git config user.name 'pih-bot'
+          git config user.email 'pih-bot@users.noreply.github.com'
+          git add data/items.json site/index.html
+          git diff --cached --quiet || git commit -m 'Refresh public feed snapshot'
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
