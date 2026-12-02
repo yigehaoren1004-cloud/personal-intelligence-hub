@@ -2,10 +2,90 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.175.0-alpha.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.1",
+    "date": "2026-12-02",
+    "id": "ebcfec7c9567507a332f"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.173.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+    "date": "2026-12-02",
+    "id": "b6b696f15133d869629a"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.3",
+    "date": "2026-12-02",
+    "id": "ae54f381f016e36419ce"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.175.0-alpha.5",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5",
+    "date": "2026-12-02",
+    "id": "75633ffca4197294e370"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.4",
+    "date": "2026-12-02",
+    "id": "4f0b3cc745446049afb6"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.2",
+    "date": "2026-12-02",
+    "id": "1fac5d649af5ec32133d"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.15",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.15",
+    "date": "2026-12-01",
+    "id": "e81c88043e6f4c03fcdd"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "rust-v0.174.0-alpha.13",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.13",
     "date": "2026-12-01",
     "id": "d873171dd425dab3f465"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.16",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.16",
+    "date": "2026-12-01",
+    "id": "c3d33d0efece7869b471"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.14",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.14",
+    "date": "2026-12-01",
+    "id": "9d22a16041644b5e0808"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0-alpha.17",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.17",
+    "date": "2026-12-01",
+    "id": "9008af39ddbd4abfdc4c"
   },
   {
     "source": "Codex Releases",
@@ -30,6 +110,14 @@
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
     "date": "2026-12-01",
     "id": "5f35e2ff1ee627b21726"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+    "date": "2026-12-01",
+    "id": "30668539d0da7cacde11"
   },
   {
     "source": "Codex Releases",
@@ -72,6 +160,22 @@
     "id": "af6f245f558be2b21504"
   },
   {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "date": "2026-11-30",
+    "id": "86e212725e614ccfd8b5"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "date": "2026-11-30",
+    "id": "39fe5e8c675cbae7f118"
+  },
+  {
     "source": "Google AI",
     "category": "AI科技",
     "title": "We're rolling out a new model training control for Search Services History.",
@@ -112,6 +216,14 @@
     "id": "bbd93c6708a5734971e3"
   },
   {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "How to choose the next safe step in application modernization",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "date": "2026-11-25",
+    "id": "aceccf6d26d1bb4adbd2"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "0.174.0-alpha.6",
@@ -136,12 +248,28 @@
     "id": "4d22e35f54c91e8c4492"
   },
   {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Art of play in the age of AI",
+    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "date": "2026-11-25",
+    "id": "4a39cf57bb34d2babc0c"
+  },
+  {
     "source": "Federal Register · BIS",
     "category": "贸易合规",
     "title": "Additions to the Entity List",
     "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
     "date": "2026-11-25",
     "id": "324822135c09958015f1"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "These are the gifts developers will actually want",
+    "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+    "date": "2026-11-24",
+    "id": "be4b0f16e6b917fc34b2"
   },
   {
     "source": "Google AI",
@@ -223,6 +351,14 @@
     "id": "a467bdf09321246f2cbd"
   },
   {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "The best things in open source are built together",
+    "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+    "date": "2026-11-19",
+    "id": "998e79986e86429e5a64"
+  },
+  {
     "source": "Google AI",
     "category": "AI科技",
     "title": "Walter Isaacson on curiosity and creativity in the AI age.",
@@ -289,6 +425,14 @@
     "source": "GitHub Blog",
     "category": "AI科技",
     "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+    "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "date": "2026-11-17",
+    "id": "e43a708838a75f179088"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Maintainers don’t need more AI bug reports. They need fixes.",
     "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
     "date": "2026-11-17",
     "id": "c68cb5d11f8dc6196bba"
@@ -300,6 +444,14 @@
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
     "date": "2026-11-17",
     "id": "830da74434e8505c737e"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Building the Agent Host Protocol for sessions that continue across devices",
+    "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+    "date": "2026-11-17",
+    "id": "69bbd8eee6f197d0f5db"
   },
   {
     "source": "GitHub Blog",
@@ -350,6 +502,14 @@
     "id": "eaf76493fdb0b4bfceb5"
   },
   {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "GitHub availability report: October 2026",
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+    "date": "2026-11-13",
+    "id": "06cea4a2c738dfb9bfa7"
+  },
+  {
     "source": "Google AI",
     "category": "AI科技",
     "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
@@ -364,6 +524,14 @@
     "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
     "date": "2026-11-12",
     "id": "d121304c3de64e9ed00c"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Build once, run on any agent: A practical guide to agent skills",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+    "date": "2026-11-12",
+    "id": "0c39fb09c31c1bc9e60c"
   },
   {
     "source": "Google AI",
