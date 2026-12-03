@@ -2,6 +2,86 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.175.0-alpha.17",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.17",
+    "date": "2026-12-03",
+    "id": "f1ebea3259edd48441d0"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.175.0-alpha.23",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+    "date": "2026-12-03",
+    "id": "e5ae1311283a70d28c03"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.14",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.14",
+    "date": "2026-12-03",
+    "id": "db6fbce2d2282a83f9e5"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.21",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21",
+    "date": "2026-12-03",
+    "id": "c4d0004c2c9de46d21f3"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.22",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22",
+    "date": "2026-12-03",
+    "id": "a9f79a16bb11215297a5"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.15",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.15",
+    "date": "2026-12-03",
+    "id": "a86e9bc80d27bf9716fd"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.20",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.20",
+    "date": "2026-12-03",
+    "id": "953735a2eaa91525e7c1"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.19",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.19",
+    "date": "2026-12-03",
+    "id": "8d0498c7ccc80dbd930c"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.18",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.18",
+    "date": "2026-12-03",
+    "id": "63eeb8ba99f5da3953e5"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.16",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.16",
+    "date": "2026-12-03",
+    "id": "010f1793dafbd74e3704"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.175.0-alpha.1",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.1",
     "date": "2026-12-02",
@@ -22,6 +102,14 @@
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.3",
     "date": "2026-12-02",
     "id": "ae54f381f016e36419ce"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "date": "2026-12-02",
+    "id": "85f785e2b7269ec7a4a1"
   },
   {
     "source": "Codex Releases",
@@ -46,6 +134,14 @@
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.2",
     "date": "2026-12-02",
     "id": "1fac5d649af5ec32133d"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Iran-related Designation",
+    "url": "https://ofac.treasury.gov/recent-actions/20261202",
+    "date": "2026-12-02",
+    "id": "0ead6dd609057b4a1b8d"
   },
   {
     "source": "Codex Releases",
