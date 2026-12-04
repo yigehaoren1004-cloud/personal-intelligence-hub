@@ -2,6 +2,94 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.176.0-alpha.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.4",
+    "date": "2026-12-04",
+    "id": "f9cdeb4b462f804412bc"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.5",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.5",
+    "date": "2026-12-04",
+    "id": "e94aa6b2f316d7d9786f"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1",
+    "date": "2026-12-04",
+    "id": "a90417cce20b89285d58"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.7",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7",
+    "date": "2026-12-04",
+    "id": "60861626b32e4ddad780"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.174.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+    "date": "2026-12-04",
+    "id": "50a7e58e4243709680af"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.6",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.6",
+    "date": "2026-12-04",
+    "id": "4db93dedb5b781627a4c"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
+    "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
+    "date": "2026-12-04",
+    "id": "2c1034a624d537632fa2"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.2",
+    "date": "2026-12-04",
+    "id": "1337e6b78876684695de"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.3",
+    "date": "2026-12-04",
+    "id": "0e305e80dbd129593a74"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.28",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28",
+    "date": "2026-12-04",
+    "id": "082c570b5b6059f2f25f"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "date": "2026-12-03",
+    "id": "f72d1d40936600152823"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.175.0-alpha.17",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.17",
     "date": "2026-12-03",
@@ -30,6 +118,14 @@
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21",
     "date": "2026-12-03",
     "id": "c4d0004c2c9de46d21f3"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "date": "2026-12-03",
+    "id": "b609acd62fea23332e1a"
   },
   {
     "source": "Codex Releases",
@@ -70,6 +166,22 @@
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.18",
     "date": "2026-12-03",
     "id": "63eeb8ba99f5da3953e5"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "date": "2026-12-03",
+    "id": "4346a676d698d15a2edc"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0-alpha.27",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.27",
+    "date": "2026-12-03",
+    "id": "33105d07a8c1f57a7771"
   },
   {
     "source": "Codex Releases",
