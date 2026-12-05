@@ -1,5 +1,53 @@
 [
   {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
+    "date": "2026-12-07",
+    "id": "7ff74d0d232eb0c21781"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+    "date": "2026-12-07",
+    "id": "4e888be319a9b4979cda"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.13",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.13",
+    "date": "2026-12-05",
+    "id": "b87a722e47ef7b169ccb"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.16",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
+    "date": "2026-12-05",
+    "id": "a91bd7565f32b5596de2"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.14",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+    "date": "2026-12-05",
+    "id": "81c25f6ab51a4a33eb4b"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.15",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15",
+    "date": "2026-12-05",
+    "id": "6c6fa5edd91d2fcd615b"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "0.176.0-alpha.4",
@@ -18,10 +66,26 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.176.0-alpha.11",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11",
+    "date": "2026-12-04",
+    "id": "ce82e507ccf34cb12a0a"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.176.0-alpha.1",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1",
     "date": "2026-12-04",
     "id": "a90417cce20b89285d58"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.8",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.8",
+    "date": "2026-12-04",
+    "id": "a257e43fbfb74737acef"
   },
   {
     "source": "Codex Releases",
@@ -48,12 +112,36 @@
     "id": "4db93dedb5b781627a4c"
   },
   {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.9",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9",
+    "date": "2026-12-04",
+    "id": "455a87cc7b21516cdc77"
+  },
+  {
     "source": "Federal Register · BIS",
     "category": "贸易合规",
     "title": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
     "date": "2026-12-04",
     "id": "2c1034a624d537632fa2"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.10",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10",
+    "date": "2026-12-04",
+    "id": "1c78338c13a370f1e5e1"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.12",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.12",
+    "date": "2026-12-04",
+    "id": "14bb066b9eb34b798532"
   },
   {
     "source": "Codex Releases",
