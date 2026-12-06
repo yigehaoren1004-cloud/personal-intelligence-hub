@@ -50,6 +50,14 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.176.0-alpha.26",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+    "date": "2026-12-06",
+    "id": "4dc6722a16c79973d7f0"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.176.0-alpha.19",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19",
     "date": "2026-12-05",
