@@ -1,11 +1,43 @@
 [
   {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.31",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
+    "date": "2026-12-07",
+    "id": "f28955794b250598bd52"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.29",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+    "date": "2026-12-07",
+    "id": "b9448a852a08380d6245"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.30",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+    "date": "2026-12-07",
+    "id": "ac04b180cbce6717e8f1"
+  },
+  {
     "source": "Federal Register · BIS",
     "category": "贸易合规",
     "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
     "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
     "date": "2026-12-07",
     "id": "7ff74d0d232eb0c21781"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.28",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+    "date": "2026-12-07",
+    "id": "69a191d00ea96322f979"
   },
   {
     "source": "Federal Register · BIS",
@@ -18,10 +50,26 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "rust-v0.176.0-alpha.32",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
+    "date": "2026-12-07",
+    "id": "28fd31bab6ee6c9d5f5e"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.176.0-alpha.22",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
     "date": "2026-12-06",
     "id": "ef1ad3d30b0845f31e02"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.27",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
+    "date": "2026-12-06",
+    "id": "adab1dde732770b769c6"
   },
   {
     "source": "Codex Releases",
