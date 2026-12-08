@@ -1,11 +1,107 @@
 [
   {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Secure your repository in two minutes with gh secure",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "date": "2026-12-08",
+    "id": "dffb78c814c98f33f03c"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "date": "2026-12-08",
+    "id": "dd8cfd0a4d0efedb24b3"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.40",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40",
+    "date": "2026-12-08",
+    "id": "d412750bf86eb477f6e3"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.41",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41",
+    "date": "2026-12-08",
+    "id": "94a71c9d94ad065b59fc"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.43",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
+    "date": "2026-12-08",
+    "id": "7c9b5cd9d49d5e1f34fa"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.42",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42",
+    "date": "2026-12-08",
+    "id": "70cdd8e6524a5b6797ae"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "date": "2026-12-08",
+    "id": "65949432abcb606cdc9b"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "0.176.0-alpha.38",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
     "date": "2026-12-08",
     "id": "60d2fa04c5261cef2077"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.44",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+    "date": "2026-12-08",
+    "id": "4dffafecfa4601b993dd"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+    "url": "https://ofac.treasury.gov/recent-actions/20261208",
+    "date": "2026-12-08",
+    "id": "4225410569aa2c939c45"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+    "date": "2026-12-08",
+    "id": "3a455ef093d957ee023e"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.39",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+    "date": "2026-12-08",
+    "id": "27253249b1789ca7f906"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.175.0-alpha.28.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1",
+    "date": "2026-12-08",
+    "id": "22a49e3c73870cf20622"
   },
   {
     "source": "GitHub Blog",
