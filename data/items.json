@@ -2,10 +2,58 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.176.0-alpha.38",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+    "date": "2026-12-08",
+    "id": "60d2fa04c5261cef2077"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "date": "2026-12-07",
+    "id": "f58d010746dbdb644e0b"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.176.0-alpha.31",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
     "date": "2026-12-07",
     "id": "f28955794b250598bd52"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.37",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
+    "date": "2026-12-07",
+    "id": "dfc5e10c5cee02b735bc"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.34",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34",
+    "date": "2026-12-07",
+    "id": "d8e99fdc9e903b76c3d0"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.33",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+    "date": "2026-12-07",
+    "id": "d716a95da8a20cc2e7f8"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "date": "2026-12-07",
+    "id": "cc0676b033594f75df68"
   },
   {
     "source": "Codex Releases",
@@ -40,6 +88,14 @@
     "id": "69a191d00ea96322f979"
   },
   {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.35",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
+    "date": "2026-12-07",
+    "id": "640a818adb320e92fd0a"
+  },
+  {
     "source": "Federal Register · BIS",
     "category": "贸易合规",
     "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
@@ -50,10 +106,26 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
-    "title": "rust-v0.176.0-alpha.32",
+    "title": "0.176.0-alpha.32",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
     "date": "2026-12-07",
     "id": "28fd31bab6ee6c9d5f5e"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.36",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36",
+    "date": "2026-12-07",
+    "id": "1f88ec2272e2c901e2f7"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Designations Updates; Designations Removals",
+    "url": "https://ofac.treasury.gov/recent-actions/20261207",
+    "date": "2026-12-07",
+    "id": "0f2d31d16f8b281deb89"
   },
   {
     "source": "Codex Releases",
