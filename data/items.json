@@ -1,5 +1,37 @@
 [
   {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.175.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+    "date": "2026-12-09",
+    "id": "ef941f27734bd4e9bad5"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.45",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+    "date": "2026-12-09",
+    "id": "d6c0e3199f2dfe1b87eb"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.0-alpha.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+    "date": "2026-12-09",
+    "id": "d220b3a9177f156ee72e"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.177.0-alpha.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
+    "date": "2026-12-09",
+    "id": "93f7cd2854090c3d457f"
+  },
+  {
     "source": "GitHub Blog",
     "category": "AI科技",
     "title": "Secure your repository in two minutes with gh secure",
