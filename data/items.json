@@ -1,11 +1,43 @@
 [
   {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "GitHub availability report: November 2026",
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "date": "2026-12-10",
+    "id": "f6ededc1f32da3900b7b"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.0-alpha.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+    "date": "2026-12-10",
+    "id": "2c5515162aa63fc72d87"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+    "date": "2026-12-09",
+    "id": "f70619603c0a936bf4a4"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "0.175.0",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
     "date": "2026-12-09",
     "id": "ef941f27734bd4e9bad5"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "date": "2026-12-09",
+    "id": "e472e806ce2378d49626"
   },
   {
     "source": "Codex Releases",
@@ -24,12 +56,52 @@
     "id": "d220b3a9177f156ee72e"
   },
   {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "date": "2026-12-09",
+    "id": "ab54aee8fed58cfbedbc"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
-    "title": "rust-v0.177.0-alpha.2",
+    "title": "0.177.0-alpha.2",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
     "date": "2026-12-09",
     "id": "93f7cd2854090c3d457f"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.0-alpha.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3",
+    "date": "2026-12-09",
+    "id": "81e6693c676a9eb28b58"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Counter Terrorism and Counter Narcotics Designations",
+    "url": "https://ofac.treasury.gov/recent-actions/20261209",
+    "date": "2026-12-09",
+    "id": "392a8757925ab305f7ad"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Creative coding from algoraves to quantum computing",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "date": "2026-12-09",
+    "id": "16554cb7e0fe292ab4be"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.0-alpha.10.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1",
+    "date": "2026-12-09",
+    "id": "15539c2ee3193b40df50"
   },
   {
     "source": "GitHub Blog",
