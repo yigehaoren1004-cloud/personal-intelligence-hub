@@ -1,5 +1,45 @@
 [
   {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+    "date": "2026-12-11",
+    "id": "f298ad4f7ea3ce8235ed"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.176.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+    "date": "2026-12-11",
+    "id": "e2dc7d6c2b6f2a8212f9"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+    "date": "2026-12-11",
+    "id": "490fc3710df8175bf137"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0-alpha.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+    "date": "2026-12-11",
+    "id": "04567b42b2d69636a87a"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0-alpha.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+    "date": "2026-12-11",
+    "id": "026658632cfbc01648df"
+  },
+  {
     "source": "GitHub Blog",
     "category": "AI科技",
     "title": "GitHub availability report: November 2026",
@@ -8,12 +48,108 @@
     "id": "f6ededc1f32da3900b7b"
   },
   {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+    "url": "https://ofac.treasury.gov/recent-actions/20261210",
+    "date": "2026-12-10",
+    "id": "f4e13e28148f52eaa4fe"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "date": "2026-12-10",
+    "id": "f2b8fd3b28cd3345ae8e"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "date": "2026-12-10",
+    "id": "d84a02b6fe9592f353c2"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0-alpha.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+    "date": "2026-12-10",
+    "id": "94a5db87e0fc957d995d"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "date": "2026-12-10",
+    "id": "8b61f33c514458c8625b"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Update on the May 2026 GitHub security incident",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "date": "2026-12-10",
+    "id": "7be6888ac74d2b888c76"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.0-alpha.7",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+    "date": "2026-12-10",
+    "id": "67625d2b5488fdfe0ecc"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.0-alpha.5",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+    "date": "2026-12-10",
+    "id": "6174f992928c70b29e34"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+    "date": "2026-12-10",
+    "id": "46204eab7c6d03a8973e"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.179.0-alpha.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1",
+    "date": "2026-12-10",
+    "id": "31e617cdaee2087a386a"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "0.177.0-alpha.4",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
     "date": "2026-12-10",
     "id": "2c5515162aa63fc72d87"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.0-alpha.6",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+    "date": "2026-12-10",
+    "id": "2a0f77e78ca7abc7457c"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "date": "2026-12-10",
+    "id": "1da7d8d014844a5c3612"
   },
   {
     "source": "GitHub Blog",
