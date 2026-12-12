@@ -2,6 +2,14 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "rust-v0.177.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+    "date": "2026-12-11",
+    "id": "f810fa430d5859888031"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.177.1",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
     "date": "2026-12-11",
@@ -14,6 +22,14 @@
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
     "date": "2026-12-11",
     "id": "e2dc7d6c2b6f2a8212f9"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+    "date": "2026-12-11",
+    "id": "b60e189355bbb40e5de7"
   },
   {
     "source": "Codex Releases",
