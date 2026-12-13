@@ -1,5 +1,53 @@
 [
   {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Directive Allocation Orders Under the Defense Priorities and Allocations System in Response to Presidential Determination on Recoverable Critical Minerals and Materials",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25319/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "date": "2026-12-14",
+    "id": "e5ca4c015255902cd7bf"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Import, End-User, Delivery Verification Certificates and Firearms Entry Clearance Requirements",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25325/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "date": "2026-12-14",
+    "id": "26c0b01a98717e29e466"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Rated Orders Under the Defense Priorities and Allocations System (DPAS)",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25321/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "date": "2026-12-14",
+    "id": "129daa5b055c7ce6bda2"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0-alpha.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+    "date": "2026-12-12",
+    "id": "e3b26e5322bd2d5c0417"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.177.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+    "date": "2026-12-12",
+    "id": "5beae0da5c6e386902ee"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0-alpha.5",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+    "date": "2026-12-12",
+    "id": "4fe65cbc93b0ecf0b212"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "rust-v0.177.2",
