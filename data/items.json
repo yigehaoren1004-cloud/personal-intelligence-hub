@@ -1,11 +1,83 @@
 [
   {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.179.0-alpha.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+    "date": "2026-12-15",
+    "id": "e3f0a91cd8bab6965941"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
+    "date": "2026-12-15",
+    "id": "ad85213d2f8a14cc5014"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0-alpha.5.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+    "date": "2026-12-15",
+    "id": "7353dca3b2c8d4f424fa"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+    "date": "2026-12-15",
+    "id": "3b9b77ab4d14304d11f3"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.179.0-alpha.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+    "date": "2026-12-14",
+    "id": "ee3d3cae2abad45faa85"
+  },
+  {
     "source": "Federal Register · BIS",
     "category": "贸易合规",
     "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Directive Allocation Orders Under the Defense Priorities and Allocations System in Response to Presidential Determination on Recoverable Critical Minerals and Materials",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25319/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
     "date": "2026-12-14",
     "id": "e5ca4c015255902cd7bf"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post",
+    "url": "https://ofac.treasury.gov/recent-actions/20261214",
+    "date": "2026-12-14",
+    "id": "db62b52018e14ca290a3"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0-alpha.6",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+    "date": "2026-12-14",
+    "id": "9b1e8aeb0591e5b03595"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0-alpha.7",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+    "date": "2026-12-14",
+    "id": "4c275b1aaf9c6c0a6c52"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.180.0-alpha.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
+    "date": "2026-12-14",
+    "id": "3f92e0b63d6e1676603d"
   },
   {
     "source": "Federal Register · BIS",
@@ -22,6 +94,14 @@
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25321/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
     "date": "2026-12-14",
     "id": "129daa5b055c7ce6bda2"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0-alpha.5.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
+    "date": "2026-12-14",
+    "id": "08137ca5f085a7837aea"
   },
   {
     "source": "Codex Releases",
