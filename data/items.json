@@ -8,12 +8,44 @@
     "id": "e66d6a79d9be6a897ee7"
   },
   {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "date": "2026-12-16",
+    "id": "624afa75f327c5f9ad8d"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "date": "2026-12-16",
+    "id": "59bc889e8b95300072b5"
+  },
+  {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+    "date": "2026-12-16",
+    "id": "4d30e911dc49f587e939"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "0.179.0-alpha.5",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
     "date": "2026-12-16",
     "id": "35451f8baa7bf512e12f"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
+    "url": "https://ofac.treasury.gov/recent-actions/20261216",
+    "date": "2026-12-16",
+    "id": "1571a42a4060230ab8c0"
   },
   {
     "source": "GitHub Blog",
