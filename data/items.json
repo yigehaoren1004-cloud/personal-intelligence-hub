@@ -2,10 +2,50 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.180.0-alpha.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
+    "date": "2026-12-16",
+    "id": "e66d6a79d9be6a897ee7"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.179.0-alpha.5",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
+    "date": "2026-12-16",
+    "id": "35451f8baa7bf512e12f"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "date": "2026-12-15",
+    "id": "e77b64fd43265927c021"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.179.0-alpha.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+    "date": "2026-12-15",
+    "id": "e4d826c3323868c55d7d"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.179.0-alpha.3",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
     "date": "2026-12-15",
     "id": "e3f0a91cd8bab6965941"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "date": "2026-12-15",
+    "id": "b0ddd4a0b8bbb833b466"
   },
   {
     "source": "Federal Register · BIS",
@@ -16,6 +56,30 @@
     "id": "ad85213d2f8a14cc5014"
   },
   {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "date": "2026-12-15",
+    "id": "a97f5886210b87424268"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "date": "2026-12-15",
+    "id": "a1bd67d3452098ef5127"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "date": "2026-12-15",
+    "id": "8ab900543df3dcc01ff4"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "0.178.0-alpha.5.2",
@@ -24,12 +88,28 @@
     "id": "7353dca3b2c8d4f424fa"
   },
   {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.178.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+    "date": "2026-12-15",
+    "id": "5b7bf61dc2b7f0333d92"
+  },
+  {
     "source": "Federal Register · BIS",
     "category": "贸易合规",
     "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
     "date": "2026-12-15",
     "id": "3b9b77ab4d14304d11f3"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Cyber-related Designations",
+    "url": "https://ofac.treasury.gov/recent-actions/20261215",
+    "date": "2026-12-15",
+    "id": "2304f167cb3e2c176424"
   },
   {
     "source": "Codex Releases",
