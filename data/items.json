@@ -2,10 +2,42 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "rust-v0.180.0-alpha.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+    "date": "2026-12-17",
+    "id": "eca54c438946db64a2cf"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.179.0-alpha.5.1",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
     "date": "2026-12-17",
     "id": "9c8ba07d03f0283a4a1f"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "date": "2026-12-17",
+    "id": "9c77a1b5e0b6291529fc"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "date": "2026-12-17",
+    "id": "78f8c504bb7bc87e0a27"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "date": "2026-12-17",
+    "id": "4b512fbdde871c84489d"
   },
   {
     "source": "Codex Releases",
