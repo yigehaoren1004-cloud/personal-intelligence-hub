@@ -2,10 +2,42 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.180.0-alpha.7",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+    "date": "2026-12-18",
+    "id": "f897ccc678125540c9a4"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.180.0-alpha.4",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
     "date": "2026-12-18",
     "id": "9acf4336e462fd990ba9"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.180.0-alpha.6",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6",
+    "date": "2026-12-18",
+    "id": "97a202c3112bb6587868"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+    "url": "https://ofac.treasury.gov/recent-actions/20261218",
+    "date": "2026-12-18",
+    "id": "1b4f6e21702b7efd8a88"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+    "date": "2026-12-18",
+    "id": "0e5303179f5d39976e02"
   },
   {
     "source": "Codex Releases",
