@@ -2,10 +2,50 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
-    "title": "rust-v0.180.0-alpha.3",
+    "title": "0.180.0-alpha.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+    "date": "2026-12-18",
+    "id": "9acf4336e462fd990ba9"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.180.0-alpha.5",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+    "date": "2026-12-18",
+    "id": "010a610dd4131fb9b8dd"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.179.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+    "date": "2026-12-17",
+    "id": "fdbc306787800d204839"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.180.0-alpha.3",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
     "date": "2026-12-17",
     "id": "eca54c438946db64a2cf"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.179.0-alpha.5.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+    "date": "2026-12-17",
+    "id": "e9702929cb1d730afd8f"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "date": "2026-12-17",
+    "id": "9cbec51ba202a55e2635"
   },
   {
     "source": "Codex Releases",
@@ -38,6 +78,14 @@
     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "date": "2026-12-17",
     "id": "4b512fbdde871c84489d"
+  },
+  {
+    "source": "OFAC Recent Actions",
+    "category": "贸易合规",
+    "title": "Venezuela-related Designation Removal",
+    "url": "https://ofac.treasury.gov/recent-actions/20261217",
+    "date": "2026-12-17",
+    "id": "3fba4cdec05078f1bec7"
   },
   {
     "source": "Codex Releases",
