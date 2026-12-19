@@ -1,5 +1,21 @@
 [
   {
+    "source": "Federal Register · BIS",
+    "category": "贸易合规",
+    "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+    "date": "2026-12-21",
+    "id": "9ff09faca62d9ba80dc7"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.180.0-alpha.10",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
+    "date": "2026-12-19",
+    "id": "5327395f433a4a6c0780"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "0.180.0-alpha.7",
