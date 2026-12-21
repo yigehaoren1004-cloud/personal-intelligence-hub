@@ -1,11 +1,43 @@
 [
   {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.180.0-alpha.13",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+    "date": "2026-12-21",
+    "id": "ea645de7e1a5cd7fc7f7"
+  },
+  {
     "source": "Federal Register · BIS",
     "category": "贸易合规",
     "title": "Export Administration Regulations: Combined Space Reform (CSR)",
     "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
     "date": "2026-12-21",
     "id": "9ff09faca62d9ba80dc7"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.180.0-alpha.14",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14",
+    "date": "2026-12-21",
+    "id": "16a126252463b422a55b"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "rust-v0.180.0-alpha.15",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
+    "date": "2026-12-21",
+    "id": "0c0079ffa848680b16ae"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.180.0-alpha.12",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+    "date": "2026-12-20",
+    "id": "c3196fc1f88f06daef82"
   },
   {
     "source": "Codex Releases",
