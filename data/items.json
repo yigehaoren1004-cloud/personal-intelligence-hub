@@ -2,6 +2,14 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.181.0-alpha.23",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+    "date": "2026-12-26",
+    "id": "cf9494b597a39fd6ec1a"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.181.0-alpha.20",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
     "date": "2026-12-25",
