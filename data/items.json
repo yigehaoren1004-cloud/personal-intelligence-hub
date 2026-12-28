@@ -1,11 +1,35 @@
 [
   {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "date": "2026-12-28",
+    "id": "c84e675bae6bdab66b19"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
+    "title": "0.181.0-alpha.34",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+    "date": "2026-12-28",
+    "id": "76e1e44733a618738064"
+  },
+  {
     "source": "Codex Releases",
     "category": "AI科技",
     "title": "0.181.0-alpha.33",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
     "date": "2026-12-28",
     "id": "3f31ccf034caa3c059b7"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "date": "2026-12-28",
+    "id": "2962f1a0774c099d51eb"
   },
   {
     "source": "Codex Releases",
