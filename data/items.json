@@ -2,6 +2,14 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.181.0-alpha.33",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+    "date": "2026-12-28",
+    "id": "3f31ccf034caa3c059b7"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.181.0-alpha.25",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
     "date": "2026-12-27",
@@ -34,6 +42,14 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
+    "title": "0.181.0-alpha.32",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+    "date": "2026-12-27",
+    "id": "4325d4e9d4ae5224ac5f"
+  },
+  {
+    "source": "Codex Releases",
+    "category": "AI科技",
     "title": "0.181.0-alpha.26",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
     "date": "2026-12-27",
@@ -58,7 +74,7 @@
   {
     "source": "Codex Releases",
     "category": "AI科技",
-    "title": "rust-v0.181.0-alpha.31",
+    "title": "0.181.0-alpha.31",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
     "date": "2026-12-27",
     "id": "1586da95983c3f9ad672"
