@@ -1,5 +1,29 @@
 [
   {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "date": "2026-12-29",
+    "id": "e69ef195ac7c92080dfb"
+  },
+  {
+    "source": "Google AI",
+    "category": "AI科技",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "date": "2026-12-29",
+    "id": "cfa353ab78cfbcc42a22"
+  },
+  {
+    "source": "GitHub Blog",
+    "category": "AI科技",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "date": "2026-12-29",
+    "id": "376c6c9453f30ec9fc66"
+  },
+  {
     "source": "GitHub Blog",
     "category": "AI科技",
     "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
